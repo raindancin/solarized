@@ -102,6 +102,7 @@ require("solarized").setup({
   },
 
   integrations = {
+    blink = true,
     treesitter = true,
     lsp = true,
     telescope = true,
