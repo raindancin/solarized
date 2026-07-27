@@ -4,8 +4,8 @@ local M = {}
 function M.get(c)
   return {
     -- menu surface — same treatment as Pmenu/PmenuBorder in editor.lua
-    BlinkCmpMenu = { fg = c.fg, bg = c.bg_statusline },
-    BlinkCmpMenuBorder = { fg = c.fg_gutter, bg = c.bg_statusline },
+    BlinkCmpMenu = { fg = c.fg, bg = c.bg },
+    BlinkCmpMenuBorder = { fg = c.fg_gutter, bg = c.bg },
     BlinkCmpMenuSelection = { bg = c.bg_highlight, bold = true },
 
     -- label / match text
