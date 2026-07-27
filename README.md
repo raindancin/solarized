@@ -1,4 +1,6 @@
-# solarized
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/50273941/220346427-b9feee05-490d-442f-bae2-42822fe69ad5.svg" alt="solarized-yinyang" width="350" />
+</div>
 
 A Neovim port of [Solarized](https://ethanschoonover.com/solarized/) built
 around semantic highlighting instead of Solarized's original per-syntax-group
